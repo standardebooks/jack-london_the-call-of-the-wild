@@ -31,27 +31,27 @@
 		<dc:title id="title">The Call of the Wild</dc:title>
 		<meta property="file-as" refines="#title">Call of the Wild, The</meta>
 		<dc:subject id="subject-1">Dogs--Fiction</dc:subject>
-		<dc:subject id="subject-2">Adventure stories</dc:subject>
-		<dc:subject id="subject-3">Nature stories</dc:subject>
-		<dc:subject id="subject-4">Klondike River Valley (Yukon)--Fiction</dc:subject>
-		<dc:subject id="subject-5">Sled dogs--Fiction</dc:subject>
-		<dc:subject id="subject-6">Pet theft--Fiction</dc:subject>
-		<dc:subject id="subject-7">Feral dogs--Fiction</dc:subject>
-		<dc:subject id="subject-8">Animal welfare--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008102051</meta>
+		<dc:subject id="subject-2">Adventure stories</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85001072</meta>
+		<dc:subject id="subject-3">Nature stories</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85090294</meta>
+		<dc:subject id="subject-4">Klondike River Valley (Yukon)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008115712</meta>
+		<dc:subject id="subject-5">Sled dogs--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008111739</meta>
+		<dc:subject id="subject-6">Pet theft--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008109111</meta>
+		<dc:subject id="subject-7">Feral dogs--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008103696</meta>
+		<dc:subject id="subject-8">Animal welfare--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2007101130</meta>
 		<meta property="schema:genre">Adventure</meta>
